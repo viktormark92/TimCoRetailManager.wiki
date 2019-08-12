@@ -15,3 +15,4 @@
 
 ## User
 * What is about with middle name ?
+* Save birthday date for sending greating letters or special offers ?
