@@ -7,7 +7,7 @@
 * searchable filter field
 
 ## Buying 
-*  the buy button should go to a separate screen, where the cashier then enters the amount paid and it calculates the change (and later would generate a receipt for the user)
+*  the buy button should go to a separate screen, where the cashier can enters the amount paid and it calculates the change (and later would generate a receipt for the user)
 
 # API
 
